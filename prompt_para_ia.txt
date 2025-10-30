@@ -1,0 +1,55 @@
+prompt para pedir a ia
+
+soy estudiante de la carrera analista en sistemas. esty haciendo un proyecto grupal que involucra python, mysql y tkinter. me toco la realizar la logica de nuestro proyecto junto a una compañera, los demas integrantes van a realizar la parte grafica y la base de dato. quiero realizar bien mi parte logica para que la integracion con las demas parte les sea mas facil a mis compñeros. trato de seguir la logica de mi profesor donde que quiere que sea bien modularizado, trate de organizar las funciones en archivos .py para que a la hora de corregir sea mas facil encontrar donde esta el error.trate tambien de dejar bien en claro los roles q cumplen los diferentes empleados de nuestro negocio.
+Nuestro proyecto trata de una tienda de mascotas de barrio, que cuenta con un horario de atencion corrido de 8 a 20 hs. de ese horario tenemos que el horario de la mañana es de 08 a 14 hs y el de la tarde es de 14a 20 hs respectivamente. la cantidad de empleados por urnos es de 2 personas siendo un cajero y un vendedor. llame al jefe de la tienda gerente en mi programa. el programa tiene las siguientes indicaciones dadas por el profesor, los dias de las clases el nos va agregando mas requerimientos que debe tener nuestro programa conforme va observando los programas de los demas compañeros. los requisitos son: 
+1.definir el proyecto
+2.alcance y limites
+3.desarrollar la base de datos que cubra toda la operabilidad del proyecto
+4.usar tablas relacionales.
+
+
+1) nuestro proyecto va a ser un programa de gestion para una tienda pet shop.
+
+2) alcance: ventas
+	*control de stock y ventas (accesorio, alimentos(casa, ropa, juguetes, camas, correas, bozal, collares, cepillos)e higiene(perfume, acondicionadores y shampoo, talco))---- envios a domicilio.
+	* personal de la tienda y sus horarios de trabajo.
+	*medios de pagos
+	*pedidos a provedores.
+	*login para empleados.
+
+escalabilidad: *servicio de baño con traslado
+		*paseos
+		
+ limites:
+	*servicio de farmacia y veterinaria.
+	*servicio web
+
+
+base de datos:
+
+tabla:
+	*empleados, 2 turnos (8-14 y 14-20) cajero y vendedor por turno.
+	*productos y stock.
+	*facturacion.
+	*proveedores.
+	
+*busquedas por proveedor y ver los productos que nos trae ese porveedor.
+*minimo de stock.
+*cierre de caja por turno y del dia.
+*categoria de producto para hacer busquedas por ejemplo perfumeria y q salgan todos los productos.
+*la factura va a tener nombre de la tienda, diferentes productos que se compra, id del empleado, fecha, hora, metodo de pago, descripcion, cantidad, el precio unitario, el total, descuentos, el id factura.
+*precio de costo, porcentaje de ganancia y precio final.
+
+el sonido de los mensajes emergentes solo para cuando los clientes hagan cagadas, no cuando estan bien.
+
+
+hacer un documento en forma de usuario de manual.
+
+podemos hacer un trugger en el valor del producto (el precio de compra)
+
+el menu tiene que tener: 
+	limpiar campos
+	ingresar productos
+	listar productos
+paso siguiente nos organizamos en un login para gerente y otro empleados. cuando dicho usuario ingrese al menu correspondiente les aparece su loguin para ingresar de forma segura y van a contar con un menu personal para cada uno. el gerente cuenta con su menu, con las siguientes opciones: panel general, registrar empleado, productos, consultas, facturacion, caja, proveedores, ventas, medios de pagos y configuracion. y el menu empleado va a contar con las siguientes opciones: se va a dividir en dos, cajeros y vendedores con sus respectivos ingresos de login. el menu cajero por ahora tiene las siguientes opciones: ventas, facturacion, caja, productos, crear pedidos a proveedores. y el meu vendedor tiene las siguientes opciones por ahora: productos, envios, servicios. 
+a continuacion te voy a enviar los archivos.py para que veas como estoy organizando la logica, como me gustan las nomenclarutas, como son los manejos de excepciones, y para que podamos completar el trabajo de a poco parte por parte. espera por favor a que te envie todos los archivos .py para comenzar a darme respuestas con codigo, porque me cuesta entender y me pierdo. y ademas yo te voy a pedir que parte en especifico del codigo quiero que me generes, porque los prebo y cambio cosas q no me convencen del todo.

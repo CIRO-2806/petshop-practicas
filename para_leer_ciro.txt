@@ -1,0 +1,7 @@
+para que leas Ciro!
+
+los archivos que estuve trabajando son menu.py, menuGerente.py, subMeu.py y funciones_menu.py
+
+luego comence a crear menuEmpleados, menuCajero, MenuVendedor pero tienen poco y nada!!!
+
+te agradezco muchisimo que me des una mano!

@@ -1,0 +1,50 @@
+1.definir el proyecto
+2.alcance y limites
+3.desarrollar la base de datos que cubra toda la operabilidad del proyecto
+4.usar tablas relacionales.
+
+
+1) nuestro proyecto va a ser un programa de gestion para una tienda pet shop.
+
+2) alcance: ventas
+	*control de stock y ventas (accesorio, alimentos(casa, ropa, juguetes, camas, correas, bozal, collares, cepillos)e higiene(perfume, acondicionadores y shampoo, talco))---- envios a domicilio.
+	* personal de la tienda y sus horarios de trabajo.
+	*medios de pagos
+	*pedidos a provedores.
+	*login para empleados.
+
+escalabilidad: *servicio de baño con traslado
+		*paseos
+		
+ limites:
+	*servicio de farmacia y veterinaria.
+	*servicio web
+
+
+base de datos:
+
+tabla:
+	*empleados, 2 turnos (8-14 y 14-20) cajero y vendedor por turno.
+	*productos y stock.
+	*facturacion.
+	*proveedores.
+	
+*busquedas por proveedor y ver los productos que nos trae ese porveedor.
+*minimo de stock.
+*cierre de caja por turno y del dia.
+*categoria de producto para hacer busquedas por ejemplo perfumeria y q salgan todos los productos.
+*la factura va a tener nombre de la tienda, diferentes productos que se compra, id del empleado, fecha, hora, metodo de pago, descripcion, cantidad, el precio unitario, el total, descuentos, el id factura.
+*precio de costo, porcentaje de ganancia y precio final.
+
+el sonido de los mensajes emergentes solo para cuando los clientes hagan cagadas, no cuando estan bien.
+
+
+hacer un documento en forma de usuario de manual.
+
+podemos hacer un trugger en el valor del producto (el precio de compra)
+
+el menu tiene que tener: 
+	limpiar campos
+	ingresar productos
+	listar productos
+	
