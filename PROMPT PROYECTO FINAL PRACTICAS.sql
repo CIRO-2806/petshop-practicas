@@ -7,7 +7,7 @@ CREATE TABLE empleado
   dni INT NOT NULL,
   telefono INT NOT NULL,
   turno CHAR NOT NULL,
-  email INT NOT NULL,
+  email VARCHAR(100) NOT NULL,
   idUsuario INT NOT NULL,
   PRIMARY KEY (id)
 );
@@ -85,7 +85,6 @@ CREATE TABLE usuario
   id INT auto_increment NOT NULL,
   username VARCHAR(100) NOT NULL,
   contraseña VARCHAR(100) NOT NULL,
-  idEmpleado INT NOT NULL,
   idRol INT NOT NULL,
   PRIMARY KEY (id)
 );
